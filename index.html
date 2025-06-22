@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phone Book</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/fontawesome/fontawesome/css/all.css" />
+</head>
+<body>
+    <div class="header mb-4"></div>
+    <nav class="sidebar">
+
+        <div class="logo-details">
+            <a href="index.html" class="nav-link">
+                <i class="fas fa-bars"></i>
+                <span class="link-name">JMA </span>
+                </a>
+        </div>
+        <ul class="nav-list">
+            <!-- <li>
+                <a href="index.html" class="nav-link jma">
+                <i class="fas fa-bars"></i>
+                <span class="link-name">JMA </span>
+                </a>
+            </li> -->
+
+            <li>
+                <a href="#" class="nav-link">
+                    <i class="fa fa-home"></i>
+                    <span class="link-name"> home </span>
+                </a>
+            </li>
+
+            <li>
+                <a href="#" class="nav-link">
+                    <i class="fa fa-contact-book"></i>
+                    <span class="link-name">phonebook</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="#" class="nav-link">
+                    <i class="fa fa-envelope"></i>
+                    <span class="link-name">message </span>
+                </a>
+            </li>
+
+            <li>
+                <a href="#" class="nav-link">
+                    <i class="fa fa-cog"></i>
+                    <span class="link-name">settings </span>
+                </a>
+            </li>
+        </ul>
+        <div class="name-job">
+            <div class="name">
+                Moyin Anthonia
+            </div>
+            <div class="job"> web developer</div>
+
+        </div>
+
+    </nav>
+
+    <div class="home-content col-12">
+        <div class="row">
+            <div class="col-12  d-flex contact-container">
+                <img src="assets/image/contact-img.png" alt="" class="contact-image">
+                <div class="contact-head">
+                    <div>
+                        <h1 class="contact-head-text text-uppercase fw-bold ">contact</h1>
+                    </div>
+                    <div>
+                        <p class="p-text text-capitalize fw-bold">welcome to jma phonebook</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+<div class="d-flex gap-4">
+    <!-- searchbar -->
+    <div class=" d-flex justify-content-center contact-form">
+        
+            <input type="text" class="search-contact" placeholder="Search for a contact...">
+            
+     </div>
+
+     <div class="d-flex ">
+       <button class="btn btn-primary add-contact-btn justify-items-center align-items-center rounded-3 fw-bold" id="#contactModal" data-bs-toggle="modal" data-bs-target="#contactModal">
+            <i class="fa fa-plus text-white "></i> Add Contact
+        </button>
+
+       
+     </div>
+     
+     
+    </div>
+
+    <div class="col-6 mx-auto mt-5">
+        <table class="table table-borderless table-responsive main-content mt-5">
+            <thead class="table-head">
+                <tr>
+                    <th scope="col">
+                        <input type="checkbox" name="" id="">
+                    </th>
+                    <th scope="col">Full Name</th>
+                    <th scope="col">Email</th>
+                    <th scope="col">Phone Number</th>
+                    
+                </tr>
+            </thead>
+        </table>
+     </div>
+
+     <!-- pop up -->
+
+<!-- <div class="pop-up col-12 d-flex">
+    <div class="form-container">
+        <div class="add-contanct-head borrder-bottom">
+            <h1 class="text-uppercase fw-bold">add contact</h1>
+        </div>
+
+        <div class="exit-icon">
+            <a href="#">
+                <i class="fa fa-times text-white"></i>
+            </a>
+        </div>
+
+        <form class="row g-3 form-content">
+            <div class="col-md-6">
+                <label for="validationDefault01" class="form-label text-capitalize"> first name</label>
+                <input type="text" class="form-control" id="validationDefault01" placeholder="first name" required>
+            </div>
+            <div class="col-md-6">
+                <label for="validationDefault02" class="form-label text-capitalize"> last name</label>
+                <input type="text" class="form-control" id="validationDefault02" placeholder="last name" required>
+            </div>
+            <div class="col-md-6">
+                <label for="validationDefault03" class="form-label text-capitalize"> email address</label>
+                <input type="text" class="form-control" id="validationDefault03" placeholder="email address" required>
+            </div>
+            <div class="col-md-6">
+                <div class="row g-0 d-flex">
+                    <label for="phone" class="form-label text-capitalize">phone numbe</label>
+                    <div class="iti iti--allow-dropdown iti--separate-dial-code">
+                        <div class="iti__flag-container">
+                            <div class="iti__selected-flag" tabindex="-1" aria-label="Phone number input">
+                                <div class="iti__flag iti__ng"></div>
+                                <div class="iti__dial-code">+234</div>
+                            </div>
+
+                        </div>
+                        <input type="tel" id="phone" class="form-control" placeholder="phone number" required>
+
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+</div> -->
+
+
+
+<!-- chat gbt -->
+
+<!-- Trigger Button -->
+<!-- <div class="container mt-5">
+    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#contactModal">
+      Add Contact
+    </button>
+  </div> -->
+  
+  <!-- Modal -->
+  <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <form class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="contactModalLabel">Add New Contact</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+  
+        <div class="modal-body">
+          <div class="mb-3">
+            <label for="firstName" class="form-label">First Name</label>
+            <input type="text" class="form-control" id="firstName" required>
+          </div>
+  
+          <div class="mb-3">
+            <label for="lastName" class="form-label">Last Name</label>
+            <input type="text" class="form-control" id="lastName" required>
+          </div>
+  
+          <div class="mb-3">
+            <label for="emailAddress" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="emailAddress" required>
+          </div>
+  
+          <div class="mb-3">
+            <label for="phoneNumber" class="form-label">Phone Number</label>
+            <input type="tel" class="form-control" id="phoneNumber" required>
+          </div>
+        </div>
+  
+        <div class="modal-footer contact-buttons">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Add Contact</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
